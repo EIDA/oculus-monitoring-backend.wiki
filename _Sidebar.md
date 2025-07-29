@@ -6,3 +6,8 @@
 >>### [station](https://github.com/EIDA/oculus-monitoring-backend/wiki/station)
 >>### [seedpsd](https://github.com/EIDA/oculus-monitoring-backend/wiki/seedpsd)
 >>### [wfcatalog](https://github.com/EIDA/oculus-monitoring-backend/wiki/wfcatalog)
+>>### [present in central eida routing](https://github.com/EIDA/oculus-monitoring-backend/wiki/present-in-central-eida-routing)
+>>### [routing information published at node](https://github.com/EIDA/oculus-monitoring-backend/wiki/routing-information-published-at-node)
+>## CORS tests
+>>### [availability]()
+>>### [dataselect]()
