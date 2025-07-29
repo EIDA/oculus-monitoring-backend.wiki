@@ -1,12 +1,18 @@
 ## Lists of webservices 
-* availability
-* dataselect
-* station
-* seedpsd
-* wfcatalog
+### availability
+
+#### test
+
+### dataselect
+
+### station
+
+### seedpsd
+
+### wfcatalog
 
 ## CORS tests
 
-## Routing information local 
+## Routing information local
 
 ## Central EIDA routing
