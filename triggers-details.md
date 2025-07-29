@@ -1,8 +1,6 @@
 ## Lists of webservices 
 ### availability
 
-#### test
-
 ### dataselect
 
 ### station
