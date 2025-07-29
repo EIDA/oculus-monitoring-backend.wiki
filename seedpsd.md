@@ -1,8 +1,30 @@
 ## Scenario
+Update interval: 5m
 
 ## accessible
+URL: ```https://{$ENDPOINT}/eidaws/seedpsd/1/```
+
+Retrieve mode: ```Headers```
+
+Timeout: ```15s```
+
+Required status codes: ```200```
 
 ## short request
+URL: ```https://{$ENDPOINT}/eidaws/seedpsd/1/```
 
-## application.wald
+Query fields:
+| name    | value                     
+| ------- | --------------------
+| net     | {$ONLINECHECK_NET}
+| sta     | {$ONLINECHECK_STA}
+| loc     | {$ONLINECHECK_LOC}
+| cha     | {$ONLINECHECK_CHA}
+| start   | {$ONLINECHECK_START}
+| end     | {$ONLINECHECK_END}
 
+Retrieve mode: ```Body```
+
+Timeout: ```15s```
+
+Required status codes: ```200```
