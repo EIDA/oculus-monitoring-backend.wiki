@@ -22,9 +22,9 @@ Query fields:
 | cha     | {$ONLINECHECK_CHA}
 | level   | response
 
-Retrieve mode: ```Body```
+Retrieve mode: ```Headers```
 
-Timeout: ```30s```
+Timeout: ```15s```
 
 Required status codes: ```200```
 

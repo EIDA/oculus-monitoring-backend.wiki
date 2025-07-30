@@ -23,7 +23,7 @@ Query fields:
 | start   | {$ONLINECHECK_START}
 | end     | {$ONLINECHECK_END}
 
-Retrieve mode: ```Body```
+Retrieve mode: ```Headers```
 
 Timeout: ```15s```
 
