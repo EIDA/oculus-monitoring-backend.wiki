@@ -1,7 +1,7 @@
 ## Scenario
 Update interval: 5m
 
-## accessible
+## accessible (Step 1)
 URL: ```https://{$ENDPOINT}/eidaws/seedpsd/1/```
 
 Retrieve mode: ```Headers```
@@ -10,7 +10,7 @@ Timeout: ```15s```
 
 Required status codes: ```200```
 
-## short request
+## short request (Step 2)
 URL: ```https://{$ENDPOINT}/eidaws/seedpsd/1/```
 
 Query fields:

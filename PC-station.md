@@ -1,7 +1,7 @@
 ## Scenario
 Update interval: 1m
 
-## 9 streams
+## 9 streams (Step 1)
 URL: ```https://{$ENDPOINT}/fdsnws/station/1/query``
 
 Query fields:
@@ -20,7 +20,7 @@ Timeout: ```15s```
 
 Required status codes: ```200```
 
-## 54 streams
+## 54 streams (Step 2)
 URL: ```https://{$ENDPOINT}/fdsnws/station/1/query```
 
 Query fields:
@@ -39,7 +39,7 @@ Timeout: ```15s```
 
 Required status codes: ```200```
 
-## 320 streams
+## 320 streams (Step 3)
 URL: ```https://{$ENDPOINT}/fdsnws/station/1/query```
 
 Query fields:

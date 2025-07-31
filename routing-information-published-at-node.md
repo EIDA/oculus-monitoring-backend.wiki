@@ -1,7 +1,7 @@
 ## Scenario
 Update interval: 15m
 
-## EIDA routing XML file
+## EIDA routing XML file (Step 1)
 URL: ```https://{$ENDPOINT}/{$ROUTINGFILE}```
 
 Retrieve mode: ```Body```

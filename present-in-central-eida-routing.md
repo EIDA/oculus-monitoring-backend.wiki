@@ -1,7 +1,7 @@
 ## Scenario
 Update interval: 60m
 
-## EIDA Routing infomation
+## EIDA Routing infomation (Step 1)
 URL: ```https://www.orfeus-eu.org/eidaws/routing/1/query```
 
 Query fields:
