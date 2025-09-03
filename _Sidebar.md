@@ -8,6 +8,7 @@
 >>### [seedpsd](https://github.com/EIDA/oculus-monitoring-backend/wiki/seedpsd)
 >>### [present in central eida routing](https://github.com/EIDA/oculus-monitoring-backend/wiki/present-in-central-eida-routing)
 >>### [routing information published at node](https://github.com/EIDA/oculus-monitoring-backend/wiki/routing-information-published-at-node)
+>>### [CORS checks](https://github.com/EIDA/oculus-monitoring-backend/wiki/cors)
 >## Lists of Performance check
 >>### [availability](https://github.com/EIDA/oculus-monitoring-backend/wiki/PC-availability)
 >>### [dataselect](https://github.com/EIDA/oculus-monitoring-backend/wiki/PC-dataselect)
