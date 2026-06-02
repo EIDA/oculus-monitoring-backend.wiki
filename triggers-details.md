@@ -6,11 +6,15 @@
 >>#### [station](https://github.com/EIDA/oculus-monitoring-backend/wiki/station)
 >>#### [wfcatalog](https://github.com/EIDA/oculus-monitoring-backend/wiki/wfcatalog)
 >>#### [seedpsd](https://github.com/EIDA/oculus-monitoring-backend/wiki/seedpsd)
->>#### [present in central eida routing](https://github.com/EIDA/oculus-monitoring-backend/wiki/present-in-central-eida-routing)
->>#### [routing information published at node](https://github.com/EIDA/oculus-monitoring-backend/wiki/routing-information-published-at-node)
 >>#### [CORS checks](https://github.com/EIDA/oculus-monitoring-backend/wiki/cors-checks)
+>### Central routing service
+>>#### [routing central information](https://github.com/EIDA/oculus-monitoring-backend/wiki/routing_service)
+>### Static routing service
+>>#### [local static routing](https://github.com/EIDA/oculus-monitoring-backend/wiki/static_routing)
 >### Lists of Performance check
 >>#### [availability](https://github.com/EIDA/oculus-monitoring-backend/wiki/PC-availability)
 >>#### [dataselect](https://github.com/EIDA/oculus-monitoring-backend/wiki/PC-dataselect)
 >>#### [station](https://github.com/EIDA/oculus-monitoring-backend/wiki/PC-station)
 >>#### [wfcatalog](https://github.com/EIDA/oculus-monitoring-backend/wiki/PC-wfcatalog)
+>### EIDA Consistency check
+>>#### [consistency](https://github.com/EIDA/oculus-monitoring-backend/wiki/consistency)
