@@ -4,6 +4,8 @@ Node : `GEOFON`, `ODC`
 
 Type:  `HTTP agent`
 
+Key: `routing.central_station`
+
 Type of information: `text`
 
 URL: `https://www.orfeus-eu.org/eidaws/routing/1/query`
@@ -42,6 +44,8 @@ Tags:
 Node : `GEOFON`, `ODC`
 
 Type: `HTTP agent`
+
+Key: `routing.central`
 
 Type of information: `text`
 
@@ -87,6 +91,8 @@ Tags:
 Node: `GEOFON`, `ODC`
 
 Type: `HTTP agent`
+
+Key: `routing.central_datasets`
 
 Type of information: `text`
 
