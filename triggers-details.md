@@ -1,4 +1,4 @@
-## [homepage](https://github.com/EIDA/oculus-monitoring-backend/wiki)
+<!-- ## [homepage](https://github.com/EIDA/oculus-monitoring-backend/wiki) -->
 ## [triggers details](https://github.com/EIDA/oculus-monitoring-backend/wiki/triggers-details)
 
 >### Lists of webservices checks
