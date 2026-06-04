@@ -1,7 +1,8 @@
 ## Scenario
+## accessible (Step 1)
+
 Update interval: 15m
 
-## accessible (Step 1)
 URL: ```https://{$ENDPOINT}/fdsnws/availability/1/```
 
 Retrieve mode: ```Headers```
